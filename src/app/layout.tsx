@@ -17,10 +17,31 @@ const playfairDisplay = Playfair_Display({
   subsets: ["latin"],
 });
 
+const siteUrl = "https://blueglovecleaning.com";
+const title = "Blue Glove Cleaning | Professional Cleaning Services";
+const description =
+  "Blue Glove Cleaning delivers reliable, thorough residential and commercial cleaning. Book your free quote today.";
+
 export const metadata: Metadata = {
-  title: "Blue Glove Cleaning | Professional Cleaning Services",
-  description:
-    "Blue Glove Cleaning delivers reliable, thorough residential and commercial cleaning. Book your free quote today.",
+  metadataBase: new URL(siteUrl),
+  title,
+  description,
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    title,
+    description,
+    url: siteUrl,
+    siteName: "Blue Glove Cleaning",
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title,
+    description,
+  },
 };
 
 export default function RootLayout({
